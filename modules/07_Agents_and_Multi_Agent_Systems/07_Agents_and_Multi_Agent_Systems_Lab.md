@@ -1,5 +1,7 @@
 # Module 07: Agents and Multi-Agent Systems — Laboratory
 
+Last updated: 2026-11-30
+
 > **Status:** Ready for Students — approved for publication by the instructor on 2026-11-20
 
 ## Goal

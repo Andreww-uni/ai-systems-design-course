@@ -1,5 +1,7 @@
 # Module 03: Evaluation and Experiment Design — Laboratory
 
+Last updated: 2026-11-30
+
 > **Status:** Ready for Students — English laboratory and Ukrainian translation approved by the instructor on 2026-10-04
 
 ## Goal

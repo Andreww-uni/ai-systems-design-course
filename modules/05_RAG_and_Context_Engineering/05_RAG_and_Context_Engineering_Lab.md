@@ -1,5 +1,7 @@
 # Module 05: **RAG** and Context Engineering — Laboratory
 
+Last updated: 2026-11-30
+
 > **Status:** Ready for Students — English laboratory and Ukrainian translation approved by the instructor on 2026-10-27
 
 ## Goal

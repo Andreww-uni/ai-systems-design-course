@@ -1,5 +1,7 @@
 # Module 01: AI Engineering Foundations — Laboratory
 
+Last updated: 2026-11-30
+
 > **Status:** Ready for Students — revised opening structure approved by the instructor on 2026-09-22
 
 ## Goal

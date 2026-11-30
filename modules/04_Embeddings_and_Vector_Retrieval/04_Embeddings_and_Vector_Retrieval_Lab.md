@@ -1,5 +1,7 @@
 # Module 04: Embeddings and Vector Retrieval — Laboratory
 
+Last updated: 2026-11-30
+
 > **Status:** Ready for Students — English laboratory and Ukrainian translation approved by the instructor on 2026-10-13
 
 ## Goal
