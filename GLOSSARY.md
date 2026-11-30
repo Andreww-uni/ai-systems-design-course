@@ -95,6 +95,7 @@
 | Evaluator-only expected result | Очікуваний результат, призначений лише для оцінювача |
 | Evidence-bound | Прив’язаний до свідчень |
 | Evolvability | Еволюційність |
+| Exact caching | Точне кешування |
 | Exact check | Точна перевірка |
 | Experiment baseline | Базова конфігурація експерименту |
 | Fallback | Запасний шлях |
@@ -226,6 +227,7 @@
 | Screenshot | Знімок екрана |
 | Selection record | Запис відбору |
 | Semantic acceptance gate | Шлюз семантичного приймання |
+| Semantic caching | Семантичне кешування |
 | Semantic review | Семантичний розгляд |
 | Semantic similarity | Семантична подібність |
 | Serving | Обслуговування |
