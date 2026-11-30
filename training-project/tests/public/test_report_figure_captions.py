@@ -16,9 +16,10 @@ def test_every_report_fixture_has_visible_caption_and_prior_reference(tmp_path, 
     text = source.read_text(encoding='utf-8')
     images = list(re.finditer(r'^!\[([^\]]+)\]\((screenshots/[^)]+)\)$', text, re.M))
     assert images
+    assert 'наведено на рисунку' not in text
     for number, image in enumerate(images, 1):
         before = text[images[number-2].end() if number > 1 else 0:image.start()]
-        assert re.search(rf'\bрисунку {number}\b', before), source
+        assert re.search(rf'(?im)^.*(?:показано.*\bрисунку {number}\b|\bрисунку {number}\b.*показано).*$', before), source
         after = text[image.end():images[number].start() if number < len(images) else len(text)]
         caption = re.match(rf'\s*Рисунок {number} — ([^\n]+)', after)
         assert caption and '.png' not in caption[1], source
