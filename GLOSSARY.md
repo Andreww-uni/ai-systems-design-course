@@ -105,6 +105,7 @@
 | Experiment baseline | Базова конфігурація експерименту |
 | Fallback | Запасний шлях |
 | Fallback portability | Портативність запасного шляху |
+| Feedback loop | Контур зворотного зв’язку |
 | Fine-tuning | Донавчання |
 | Fitness functions | Функції придатності |
 | Fork | Форк |
@@ -276,6 +277,7 @@
 | Unsupported generation | Непідкріплене генерування |
 | Use case | Сценарій використання |
 | Usefulness threshold | Поріг корисності |
+| User feedback | Зворотний зв’язок від користувача |
 | Vector index | Векторний індекс |
 | Vector-similarity measure | Міра векторної подібності |
 | Write-once | Одноразовий запис |
