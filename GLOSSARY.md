@@ -36,6 +36,7 @@
 | Authorized human reviewer | Уповноважений рецензент |
 | Authorized writer | Уповноважений засіб запису |
 | Autoregressive language model | Авторегресійна мовна модель |
+| Backup | Резервна копія |
 | Benchmark | Бенчмарк |
 | Binary source-support screening | Бінарний скринінг підкріплення джерелом |
 | Boundary rule | Правило межі |
@@ -75,6 +76,8 @@
 | Criterion | Критерій |
 | Data leakage | Витік даних |
 | Data quality | Якість даних |
+| Data restoration | Відновлення даних |
+| Deployment | Розгортання |
 | Design pattern | Патерн проєктування |
 | Deterministic invariant gate | Шлюз детермінованих інваріантів |
 | Development case | Випадок для розроблення |
