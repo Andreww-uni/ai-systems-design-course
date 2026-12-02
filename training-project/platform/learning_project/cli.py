@@ -739,6 +739,14 @@ def _build_parser() -> argparse.ArgumentParser:
             else:
                 generation.add_argument('--runs-dir', type=Path, required=True)
 
+    lab08 = commands.add_parser('lab08', help='Prepare and verify the Laboratory 08 report.')
+    lab08_commands = lab08.add_subparsers(dest='lab08_command', required=True)
+    for action in ('init-report', 'validate-report', 'verify'):
+        reporting = lab08_commands.add_parser(action)
+        reporting.add_argument('--report-dir', type=Path, required=True)
+        if action == 'verify':
+            reporting.add_argument('--final-commit', required=True)
+
     lab07 = commands.add_parser('lab07', help='Observe a bounded model-selected read.')
     lab07_commands = lab07.add_subparsers(dest='lab07_command', required=True)
     for command in ('init-report', 'validate-report', 'verify'):
@@ -1605,6 +1613,18 @@ def _print_lab07_result(result: dict, *, json_output: bool) -> None:
             print(f'{key}: {value}')
 
 
+def _run_lab08(args: argparse.Namespace) -> int:
+    from . import lab08_reporting
+    if args.lab08_command == 'init-report':
+        result = lab08_reporting.init_report(args.report_dir)
+    elif args.lab08_command == 'validate-report':
+        result = lab08_reporting.validate_report(args.report_dir)
+    else:
+        result = lab08_reporting.verify(args.report_dir, args.final_commit)
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+    return 0 if result.get('outcome', result.get('status')) == 'passed' else 1
+
+
 def _run_lab07(args: argparse.Namespace) -> int:
     if args.lab07_command in ('init-report', 'validate-report', 'verify'):
         from . import lab07_reporting
@@ -1649,6 +1669,7 @@ def main(argv: list[str] | None = None) -> int:
         "lab05": _run_lab05,
         "lab06": _run_lab06,
         "lab07": _run_lab07,
+        "lab08": _run_lab08,
     }
     try:
         return handlers[args.command](args)
