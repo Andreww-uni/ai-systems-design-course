@@ -1,6 +1,6 @@
 # Module 05: **RAG** and Context Engineering — Laboratory
 
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 > **Status:** Ready for Students — English laboratory and Ukrainian translation approved by the instructor on 2026-10-27
 
@@ -55,7 +55,7 @@ After completing the laboratory, the student can:
 - Laboratories 01–04 completed on personal branches.
 - The current `training-project` release synchronized and its dependencies installed with the project instructions.
 - Authenticated AGY access from Laboratory 02.
-- AGY model catalogue containing `gemini-3.8-flash-medium` and sufficient AGY quota for six generation runs.
+- AGY model catalogue containing `gemini-4-hydrogen-medium` and sufficient AGY quota for six generation runs.
 - A fork of the course repository with permission to create and push a personal branch.
 - A Windows workstation with a local administrator account, or a Linux or macOS workstation with equivalent rights to install project dependencies and write under the repository tree. Course laboratories assume administrator rights on Windows and are not adapted for limited Windows accounts.
 
@@ -405,7 +405,7 @@ The two configurations may use the same AGY model identifier. When the two confi
 
 The **bounded model request** must already exist at `reports/lab05/context-construction/bounded-model-request.json` and identify `BMR-05-1`. The student must have authenticated AGY access from Laboratory 02. The executable path requires no paid API call. AGY quota and provider waiting time remain external availability constraints.
 
-From `AI_Systems_Design/training-project`, the student runs every command in Student Steps 11–13. Before preparing the generation cases, the student runs `agy models` and confirms the presence of `gemini-3.8-flash-medium`. If the model identifier is absent or AGY quota is unavailable, the student stops without changing the **shared experiment protocol** and preserves the displayed availability message for diagnosis.
+From `AI_Systems_Design/training-project`, the student runs every command in Student Steps 11–13. Before preparing the generation cases, the student runs `agy models` and confirms the presence of `gemini-4-hydrogen-medium`. If the model identifier is absent or AGY quota is unavailable, the student stops without changing the **shared experiment protocol** and preserves the displayed availability message for diagnosis.
 
 ### Student Step 11 — Prepare the generation cases
 
@@ -415,8 +415,8 @@ Windows PowerShell:
 agy models
 uv run learning-project lab05 prepare-generation-cases `
   --report-dir reports/lab05 `
-  --baseline-model-id gemini-3.8-flash-medium `
-  --candidate-model-id gemini-3.8-flash-medium `
+  --baseline-model-id gemini-4-hydrogen-medium `
+  --candidate-model-id gemini-4-hydrogen-medium `
   --by "<student-id>"
 ```
 
@@ -426,8 +426,8 @@ Linux and macOS:
 agy models
 uv run learning-project lab05 prepare-generation-cases \
   --report-dir reports/lab05 \
-  --baseline-model-id gemini-3.8-flash-medium \
-  --candidate-model-id gemini-3.8-flash-medium \
+  --baseline-model-id gemini-4-hydrogen-medium \
+  --candidate-model-id gemini-4-hydrogen-medium \
   --by "<student-id>"
 ```
 

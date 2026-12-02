@@ -1,6 +1,6 @@
 # Module 06: Knowledge Graphs and GraphRAG — Laboratory
 
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 > **Status:** Ready for Students — English laboratory and Ukrainian translation approved by the instructor on 2026-11-10
 
@@ -58,7 +58,7 @@ After completing the laboratory, the student can:
 - Laboratories 01–05 completed on personal branches.
 - The current `training-project` release synchronized and its dependencies installed with the project instructions.
 - Authenticated AGY access from Laboratory 02.
-- AGY model catalogue containing `gemini-3.8-flash-low` and sufficient no-cost AGY quota for four generation runs.
+- AGY model catalogue containing `gemini-4-hydrogen-low` and sufficient no-cost AGY quota for four generation runs.
 - A fork of the course repository with permission to create and push a personal branch.
 - A Windows workstation with a local administrator account, or a Linux or macOS workstation with equivalent rights to install project dependencies and write under the repository tree. Course laboratories assume administrator rights on Windows and are not adapted for limited Windows accounts.
 
@@ -414,7 +414,7 @@ The student uses the accepted `student/lab06-collection/`, compiled `reports/lab
 
 ### Student Step 12 — Freeze the shared experiment protocol and bounded model requests
 
-The student checks model access with `agy models`. If authentication is missing, the student runs `agy` interactively and signs in. The documented generator is `gemini-3.8-flash-low`; the student stops if that generator or the existing no-cost allowance is unavailable. The student does not silently substitute a model or enable paid credits. Before execution, the student opens the global language-correction rule file in a text editor, if the file exists:
+The student checks model access with `agy models`. If authentication is missing, the student runs `agy` interactively and signs in. The documented generator is `gemini-4-hydrogen-low`; the student stops if that generator or the existing no-cost allowance is unavailable. The student does not silently substitute a model or enable paid credits. Before execution, the student opens the global language-correction rule file in a text editor, if the file exists:
 
 - Windows PowerShell path: `$HOME\.gemini\GEMINI.md`.
 - Linux and macOS path: `~/.gemini/GEMINI.md`.
@@ -424,7 +424,7 @@ If the global rule file contains `Apply these rules to every response:`, the stu
 The student prepares the **shared experiment protocol** before inspecting the current run's outputs:
 
 ```text
-uv run learning-project lab06 prepare-generation --collection student/lab06-collection --graph reports/lab06/graph-preparation/graph.json --model gemini-3.8-flash-low --output reports/lab06/generation/protocol.json
+uv run learning-project lab06 prepare-generation --collection student/lab06-collection --graph reports/lab06/graph-preparation/graph.json --model gemini-4-hydrogen-low --output reports/lab06/generation/protocol.json
 ```
 
 The complete **evaluation cases** name a version, development membership, risk group, public-source provenance, collection scope, original candidates, evaluator-only **reference** and reviewer metadata:

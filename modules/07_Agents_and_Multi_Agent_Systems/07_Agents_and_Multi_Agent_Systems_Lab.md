@@ -1,6 +1,6 @@
 # Module 07: Agents and Multi-Agent Systems — Laboratory
 
-Last updated: 2026-11-30
+Last updated: 2026-12-02
 
 > **Status:** Ready for Students — approved for publication by the instructor on 2026-11-20
 
@@ -89,7 +89,7 @@ Student Step 1 stops after the operation returns candidate passages. The candida
 
 ### Inputs and responsibilities
 
-The student starts from the cumulative `training-project` with the supported `uv` environment from Laboratories 01–06. The student needs authenticated AGY access with available no-cost allowance. The example uses the currently verified model identifier `gemini-3.8-flash-low`; `agy models` must list the identifier before execution. A successful catalogue request does not prove remaining quota or model capacity. The command disables paid-credit opt-in through `useG1Credits: false`; the student must stop on exhaustion rather than purchase credits for the exercise.
+The student starts from the cumulative `training-project` with the supported `uv` environment from Laboratories 01–06. The student needs authenticated AGY access with available no-cost allowance. The example uses the currently verified model identifier `gemini-4-hydrogen-low`; `agy models` must list the identifier before execution. A successful catalogue request does not prove remaining quota or model capacity. The command disables paid-credit opt-in through `useG1Credits: false`; the student must stop on exhaustion rather than purchase credits for the exercise.
 
 The course supplies `cases/lab07/accessible-passages.json`, a read-only synthetic source resource identified as `S-AGENT/v1`. The passages instantiate Module 07 Section 1.3; the resource is not a change to the **canonical knowledge collection** accepted in Laboratory 06.
 
@@ -111,7 +111,7 @@ From `training-project`, run the following commands in Windows PowerShell or a L
 
 ```text
 agy models
-uv run learning-project lab07 run-first-action --model gemini-3.8-flash-low --output-dir reports/lab07/first-read
+uv run learning-project lab07 run-first-action --model gemini-4-hydrogen-low --output-dir reports/lab07/first-read
 ```
 
 The command reserves a create-only attempt and writes the exact action-selection **bounded model request** before invoking AGY. The three request fields are `task instruction`, `supplied source evidence` and `output contract`. The operation schema is part of the output contract, not a separate AGY schema-repair turn. The model returns a proposed action; application code performs the permitted search. No model tool call executes the search directly.
@@ -148,7 +148,7 @@ The student continues the original task: explain why a **query embedding** is ne
 
 ### Inputs and application limits
 
-Use the completed `reports/lab07/first-read` from Student Step 1 and the unchanged course resource `cases/lab07/accessible-passages.json`. Continue only after the first-read checks establish `candidates returned` and a nonempty candidate list. The continuation validates the retained request, action and trace by replaying the captured response against the course resource without calling a provider. The original capture remains unchanged. Authenticated AGY access with available no-cost allowance is still required; stop on unavailability or exhaustion. The requested model identifier remains `gemini-3.8-flash-low`; the provider envelope does not independently attest the served model or account.
+Use the completed `reports/lab07/first-read` from Student Step 1 and the unchanged course resource `cases/lab07/accessible-passages.json`. Continue only after the first-read checks establish `candidates returned` and a nonempty candidate list. The continuation validates the retained request, action and trace by replaying the captured response against the course resource without calling a provider. The original capture remains unchanged. Authenticated AGY access with available no-cost allowance is still required; stop on unavailability or exhaustion. The requested model identifier remains `gemini-4-hydrogen-low`; the provider envelope does not independently attest the served model or account.
 
 The application owns the following limits:
 
@@ -163,7 +163,7 @@ From `training-project`, run the following commands in Windows PowerShell or a L
 
 ```text
 agy models
-uv run learning-project lab07 continue-adaptive --first-action-dir reports/lab07/first-read --model gemini-3.8-flash-low --output-dir reports/lab07/adaptive
+uv run learning-project lab07 continue-adaptive --first-action-dir reports/lab07/first-read --model gemini-4-hydrogen-low --output-dir reports/lab07/adaptive
 ```
 
 The output directory is create-only. If the model identifier is absent, the first-read capture is missing or inconsistent, or any reserved output exists, stop and preserve the available files. Do not overwrite an attempt or repeat the model call to obtain a favorable choice.
@@ -204,7 +204,7 @@ The student records the comparison conditions before the fixed call:
 
 - **Task and starting evidence:** the original question and exact retained first-read capture already used by the adaptive attempt; no extra passage is preloaded.
 - **Available resources and permissions:** unchanged `cases/lab07/accessible-passages.json`, two-operation **tool inventory**, no canonical writes and create-only local outputs.
-- **Model and acquisition:** requested `gemini-3.8-flash-low`, provider-default generation settings, `useG1Credits: false`, one attempt per call, no repair turn or retry. The served model and account are not independently attested by the envelope.
+- **Model and acquisition:** requested `gemini-4-hydrogen-low`, provider-default generation settings, `useG1Credits: false`, one attempt per call, no repair turn or retry. The served model and account are not independently attested by the envelope.
 - **Changed factors:** fixed versus adaptive control, any subsequently changed evidence, independent call times and any observable provider/context difference. Unknown provider conditions remain unknown.
 - **Observation boundary:** each continuation starts after validation of the same retained first read and ends after outcome handling, before writing final run metadata. Admission, provider waiting and extraction are included. Initial first-read execution, human judgment and reporting are excluded from both continuation times.
 
@@ -224,7 +224,7 @@ Use the completed adaptive attempt from Student Step 2. From `training-project`,
 
 ```text
 agy models
-uv run learning-project lab07 run-fixed --first-action-dir reports/lab07/first-read --model gemini-3.8-flash-low --output-dir reports/lab07/fixed
+uv run learning-project lab07 run-fixed --first-action-dir reports/lab07/first-read --model gemini-4-hydrogen-low --output-dir reports/lab07/fixed
 ```
 
 Stop if no-cost model access is unavailable, the retained capture is inconsistent or any fixed output position already exists. Do not overwrite an attempt or retry after failure. A generation failure leaves available request, raw response and status records; preserve the missing outcome and actual reason rather than substituting a **refusal**.
