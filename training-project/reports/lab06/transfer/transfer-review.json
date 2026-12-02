@@ -1,0 +1,60 @@
+{
+  "study_area": "Linear algebra",
+  "scope": "Bounded transfer outside the teaching collection; no write to student/lab06-collection; no model call; no configuration comparison.",
+  "fragment": {
+    "id": "F-LA-1",
+    "text": "In this study route, understanding matrix multiplication requires understanding the dot product of two vectors.",
+    "provenance": {
+      "source_id": "S-SYNTH-LA",
+      "version": "v1",
+      "location": "sentence 1",
+      "origin": "synthetic fragment authored by the student for this transfer"
+    }
+  },
+  "concepts": [
+    {
+      "id": "C-MATMUL",
+      "primary_label": "Matrix multiplication",
+      "type": "Concept"
+    },
+    {
+      "id": "C-DOT",
+      "primary_label": "Dot product",
+      "type": "Concept"
+    }
+  ],
+  "mentions": [
+    {
+      "id": "M-LA-1",
+      "fragment_id": "F-LA-1",
+      "start": 35,
+      "end": 56,
+      "text": "matrix multiplication",
+      "concept_id": "C-MATMUL"
+    },
+    {
+      "id": "M-LA-2",
+      "fragment_id": "F-LA-1",
+      "start": 84,
+      "end": 95,
+      "text": "dot product",
+      "concept_id": "C-DOT"
+    }
+  ],
+  "proposal": {
+    "id": "P-LA-1",
+    "type": "requires",
+    "from": "C-MATMUL",
+    "to": "C-DOT",
+    "direction": "dependent -> prerequisite",
+    "qualification": "In this study route",
+    "support_fragment_ids": [
+      "F-LA-1"
+    ]
+  },
+  "structural_validation": "conforms: both endpoints are Concept records, mention spans match the exact fragment text, the support reference resolves to F-LA-1.",
+  "source_support_judgment": "F-LA-1 states that understanding matrix multiplication requires understanding the dot product, in this direction and with the qualification 'In this study route'.",
+  "decision": "accept",
+  "decision_reason": "F-LA-1 supports the exact proposed direction and qualification; no universal learning order is claimed.",
+  "reviewer": "lepskyi-kn1223b"
+}
