@@ -11,7 +11,13 @@
 | Accepted state | Прийнятий стан |
 | Actor | Актор |
 | Adaptability | Адаптивність |
+| Agent | Агент |
+| Agent action plan | План дій агента |
+| Agent environment | Середовище агента |
 | Agent harness | Середовище взаємодії з ШІ-агентом |
+| Agent loop | Цикл агента |
+| Agent memory | Пам’ять агента |
+| Agent operation orchestration | Оркестрація операцій агента |
 | AI engineering | Інженерія штучного інтелекту |
 | AI engineering stack | Стек інженерії штучного інтелекту |
 | AI judge | ШІ-оцінювач |
@@ -30,6 +36,7 @@
 | Authorized human reviewer | Уповноважений рецензент |
 | Authorized writer | Уповноважений засіб запису |
 | Autoregressive language model | Авторегресійна мовна модель |
+| Backup | Резервна копія |
 | Benchmark | Бенчмарк |
 | Binary source-support screening | Бінарний скринінг підкріплення джерелом |
 | Boundary rule | Правило межі |
@@ -68,6 +75,9 @@
 | Cosine similarity | Косинусна подібність |
 | Criterion | Критерій |
 | Data leakage | Витік даних |
+| Data quality | Якість даних |
+| Data restoration | Відновлення даних |
+| Deployment | Розгортання |
 | Design pattern | Патерн проєктування |
 | Deterministic invariant gate | Шлюз детермінованих інваріантів |
 | Development case | Випадок для розроблення |
@@ -86,12 +96,16 @@
 | Evaluation set | Набір даних для оцінювання |
 | Evaluator variability | Мінливість оцінювача |
 | Evaluator-only expected result | Очікуваний результат, призначений лише для оцінювача |
+| Event log | Журнал подій |
 | Evidence-bound | Прив’язаний до свідчень |
 | Evolvability | Еволюційність |
+| Exact caching | Точне кешування |
 | Exact check | Точна перевірка |
+| Execution trace | Траса виконання |
 | Experiment baseline | Базова конфігурація експерименту |
 | Fallback | Запасний шлях |
 | Fallback portability | Портативність запасного шляху |
+| Feedback loop | Контур зворотного зв’язку |
 | Fine-tuning | Донавчання |
 | Fitness functions | Функції придатності |
 | Fork | Форк |
@@ -123,6 +137,7 @@
 | Indirect prompt injection | Непряма ін’єкція промпту |
 | Inference | Виведення |
 | Information need | Інформаційна потреба |
+| Inter-agent orchestration | Оркестрація міжагентної взаємодії |
 | Iterative AI-system lifecycle | Ітеративний життєвий цикл системи ШІ |
 | Knowledge extraction | Видобування знань |
 | Knowledge graph | Граф знань |
@@ -140,10 +155,13 @@
 | Markdown vault | Сховище Markdown-файлів |
 | Metric | Метрика |
 | Model gateway | Шлюз доступу до моделей |
+| Model router | Маршрутизатор моделей |
 | Model under consideration | Модель, яку розглядають |
 | Model-backed concept-proposal operation | Операція пропозиції поняття з використанням моделі |
 | Model-backed prerequisite-explanation operation | Операція пояснення передумов із використанням моделі |
 | Modular monolith | Модульний моноліт |
+| Monitoring | Моніторинг |
+| Multi-agent system | Багатоагентна система |
 | Mutation authority | Повноваження змінювати стан |
 | Next-token generation | Генерування наступного токена |
 | Non-goals | Нецілі |
@@ -155,9 +173,11 @@
 | Open-weight model | Модель з відкритими вагами |
 | Operational evidence | Операційні свідчення |
 | Operator | Оператор |
+| Orchestrator agent | Агент-оркестратор |
 | Output contract | Контракт виходу |
 | Overlap | Перекриття |
 | Pairwise comparison | Парне порівняння |
+| Planning agent actions | Планування дій агента |
 | Ports and adapters | Порти та адаптери |
 | Precision | Точність позитивних передбачень |
 | Precision at k | Точність на k |
@@ -214,6 +234,7 @@
 | Screenshot | Знімок екрана |
 | Selection record | Запис відбору |
 | Semantic acceptance gate | Шлюз семантичного приймання |
+| Semantic caching | Семантичне кешування |
 | Semantic review | Семантичний розгляд |
 | Semantic similarity | Семантична подібність |
 | Serving | Обслуговування |
@@ -245,6 +266,8 @@
 | Throughput | Пропускна здатність |
 | Token | Токен |
 | Tokenization | Токенізація |
+| Tool | Інструмент |
+| Tool inventory | Перелік доступних інструментів |
 | Top-k retrieval | Пошук верхніх k |
 | Trade-off | Компроміс |
 | Trade-off analysis | Аналіз компромісів |
@@ -254,6 +277,7 @@
 | Unsupported generation | Непідкріплене генерування |
 | Use case | Сценарій використання |
 | Usefulness threshold | Поріг корисності |
+| User feedback | Зворотний зв’язок від користувача |
 | Vector index | Векторний індекс |
 | Vector-similarity measure | Міра векторної подібності |
 | Write-once | Одноразовий запис |
