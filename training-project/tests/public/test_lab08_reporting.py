@@ -1,8 +1,26 @@
+import json
 import subprocess
 from pathlib import Path
 
 from PIL import Image
 from learning_project.cli import main
+
+
+def test_lab08_console_formats(tmp_path, monkeypatch, capsys):
+    monkeypatch.chdir(tmp_path)
+    args = ['--report-dir', 'звіт/лабораторна']
+    assert main(['lab08', 'init-report', *args]) == 0
+    human = capsys.readouterr()
+    assert human.out == f'status: passed\nsource_report: {Path(args[1])/"REPORT.md"}\n'
+    assert main(['lab08', 'validate-report', *args]) == 1
+    human = capsys.readouterr()
+    assert main(['lab08', 'validate-report', *args, '--json']) == 1
+    machine = capsys.readouterr()
+    data = json.loads(machine.out)
+    assert data['status'] == 'failed' and isinstance(data['checks'], list)
+    assert human.out == (f"schema_version: {data['schema_version']}\nlab_id: lab08\nstatus: failed\nchecks:\n"
+                         + json.dumps(data['checks'], indent=2, ensure_ascii=False) + '\n')
+    assert human.err == machine.err == ''
 
 
 def test_lab08_reporting_route(tmp_path, monkeypatch):
