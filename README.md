@@ -19,3 +19,5 @@ English title: **AI Engineering: Design of Artificial Intelligence Systems**.
 Матеріали модулів розміщено в каталозі [modules](modules/).
 
 [Модуль 07: Агенти та багатоагентні системи](modules/07_Agents_and_Multi_Agent_Systems/README.md).
+
+[Модуль 08: Системи ШІ: готовність до експлуатації та супровід](modules/08_Production_AI_Systems_and_Capstone/README.md).
