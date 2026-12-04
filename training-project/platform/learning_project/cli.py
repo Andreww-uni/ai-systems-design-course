@@ -744,6 +744,7 @@ def _build_parser() -> argparse.ArgumentParser:
     for action in ('init-report', 'validate-report', 'verify'):
         reporting = lab08_commands.add_parser(action)
         reporting.add_argument('--report-dir', type=Path, required=True)
+        reporting.add_argument('--json', dest='json_output', action='store_true')
         if action == 'verify':
             reporting.add_argument('--final-commit', required=True)
 
@@ -1601,7 +1602,7 @@ def _run_lab06(args: argparse.Namespace) -> int:
     raise WorkflowError(f"Unknown Laboratory 06 command: {args.lab06_command}")
 
 
-def _print_lab07_result(result: dict, *, json_output: bool) -> None:
+def _print_labelled_result(result: dict, *, json_output: bool) -> None:
     if json_output:
         print(json.dumps(result, ensure_ascii=False))
         return
@@ -1621,7 +1622,7 @@ def _run_lab08(args: argparse.Namespace) -> int:
         result = lab08_reporting.validate_report(args.report_dir)
     else:
         result = lab08_reporting.verify(args.report_dir, args.final_commit)
-    print(json.dumps(result, ensure_ascii=False, indent=2))
+    _print_labelled_result(result, json_output=args.json_output)
     return 0 if result.get('outcome', result.get('status')) == 'passed' else 1
 
 
@@ -1637,7 +1638,7 @@ def _run_lab07(args: argparse.Namespace) -> int:
         else:
             result = lab07_reporting.validate_report(report_dir=args.report_dir)
             key = 'status'
-        _print_lab07_result(result, json_output=args.json_output)
+        _print_labelled_result(result, json_output=args.json_output)
         return 0 if result[key] == 'passed' else 1
     from .lab07 import run_first_action
     from .lab07_loop import continue_adaptive
@@ -1651,7 +1652,7 @@ def _run_lab07(args: argparse.Namespace) -> int:
         result = continue_adaptive(first_action_dir=args.first_action_dir, model_id=args.model, output_dir=args.output_dir)
     else:
         result = run_first_action(model_id=args.model, output_dir=args.output_dir)
-    _print_lab07_result(result, json_output=args.json_output)
+    _print_labelled_result(result, json_output=args.json_output)
     return 0
 
 

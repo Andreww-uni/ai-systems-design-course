@@ -1,6 +1,6 @@
 # Module 07: Agents and Multi-Agent Systems — Laboratory
 
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 > **Status:** Ready for Students — approved for publication by the instructor on 2026-11-20
 
@@ -59,7 +59,19 @@ The teaching example applies the general control approach to explaining why a **
 
 The student runs the actual route and separately acts as **human evaluator**. The application owns source access, admission, permission checks, invocation, observation delivery and stopping limits. The **canonical knowledge collection** remains unchanged. Workspace report/runtime outputs are not accepted knowledge. The experiment does not implement a **multi-agent system** or another retrieval algorithm.
 
-All commands below run from the synchronized `training-project` directory. Replace `<student-id>` with the personal branch identifier; create that branch using the course Git procedure before initialization. Do not begin model execution before the source report exists.
+Run the subsequent laboratory commands from the synchronized `training-project` directory. Do not begin model execution before the source report exists.
+
+### Personal branch
+
+Start from the completed `lab06/STUDENT-ID` branch. Replace `STUDENT-ID` with your identifier. Create the branch only from a clean working tree. If `lab07/STUDENT-ID` already exists, do not recreate it: run `git switch lab07/STUDENT-ID` and check its name.
+
+```text
+git switch lab06/STUDENT-ID
+git switch -c lab07/STUDENT-ID
+git branch --show-current
+```
+
+Run the commands one at a time. Stop if a command fails. Continue only if `git branch --show-current` shows `lab07/STUDENT-ID`.
 
 ## Steps
 
@@ -337,6 +349,19 @@ uv run learning-project prepare-report reports/lab07/REPORT.md --max-width 1800 
 ```
 
 The explicit 1800-pixel bounds preserve the readable detail of the checkpoint images within that size; inspect the generated copy before submission. The generated `reports/lab07/submission/REPORT.md` embeds the reached images. The source report keeps relative image links. The generated copy is ignored by the shared project rule and is not committed. If packaging fails, preserve the exact error and do not claim that a standalone report was produced.
+
+### GitHub branch check before submission
+
+Before submitting in Teams, push the verified commit on your personal branch to your fork. Replace `STUDENT-ID` with your identifier. Run the commands in order. The first two must show your fork as `origin` for fetch and push and `lab07/STUDENT-ID` as the current branch.
+
+```text
+git remote -v
+git branch --show-current
+git push -u origin HEAD
+git ls-remote --exit-code origin refs/heads/lab07/STUDENT-ID
+```
+
+The last command must return the full final commit hash recorded by verification. If the branch is missing, a command fails, or the hashes differ, resolve the discrepancy before submitting. Do not force-push.
 
 ## Submission artifacts
 

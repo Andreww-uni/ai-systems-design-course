@@ -37,6 +37,8 @@ The submitted narrative report is written in Ukrainian.
 
 ## Submission
 
+Before submitting in Teams, push the final personal branch to `origin` (your GitHub fork, not the course repository) and verify that the named branch on GitHub points to the commit specified by the laboratory. For exact-HEAD verification this is the full verified hash; if the laboratory explicitly requires a later packaging commit, the branch points to that packaging commit while the report identifies the verified evidence commit. A fork link or a local verification result is not proof of a push.
+
 Reports are uploaded to the corresponding Microsoft Teams assignment. The narrative report is one Markdown file named `REPORT.md`. That file is attached directly; a link is not a submission.
 
 The laboratory may also require a small set of machine-readable evidence files. Those files are attached individually. An archive is not accepted.

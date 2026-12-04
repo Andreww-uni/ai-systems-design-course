@@ -1,6 +1,6 @@
 # Module 06: Knowledge Graphs and GraphRAG — Laboratory
 
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 > **Status:** Ready for Students — English laboratory and Ukrainian translation approved by the instructor on 2026-11-10
 
@@ -71,18 +71,28 @@ The course supplies:
 - evidence-preparation fixtures, evaluation cases, evaluator-only references, one 250-character **context budget**, one generator configuration, rubric checks and predeclared **acceptance conditions**;
 - the Laboratory 06 report fixture `fixtures/lab06/REPORT.md`.
 
-Create the personal Laboratory 06 branch from the completed Laboratory 05 branch. Initialize the source report and screenshot directory before running any Laboratory 06 operation. Supplied rankings and captured extraction proposals are teaching inputs, not fresh retrieval measurements or acceptance decisions.
+Initialize the source report and screenshot directory before running any Laboratory 06 operation. Supplied rankings and captured extraction proposals are teaching inputs, not fresh retrieval measurements or acceptance decisions.
+
+### Personal branch
+
+Start from the completed `lab05/STUDENT-ID` branch. Replace `STUDENT-ID` with your identifier. Create the branch only from a clean working tree. If `lab06/STUDENT-ID` already exists, do not recreate it: run `git switch lab06/STUDENT-ID` and check its name.
+
+```text
+git switch lab05/STUDENT-ID
+git switch -c lab06/STUDENT-ID
+git branch --show-current
+```
+
+Run the commands one at a time. Stop if a command fails. Continue only if `git branch --show-current` shows `lab06/STUDENT-ID`.
 
 ## Steps
 
-### Student Step 1 — Create the branch and initialize the report route
+### Student Step 1 — Initialize the report
 Start from the repository root:
 
 Windows PowerShell:
 
 ```powershell
-git switch lab05/<student-id>
-git switch -c lab06/<student-id>
 cd .\training-project
 New-Item -ItemType Directory -Force reports/lab06/screenshots | Out-Null
 if (-not (Test-Path reports/lab06/REPORT.md)) { Copy-Item fixtures/lab06/REPORT.md reports/lab06/REPORT.md }
@@ -91,8 +101,6 @@ if (-not (Test-Path reports/lab06/REPORT.md)) { Copy-Item fixtures/lab06/REPORT.
 Linux and macOS:
 
 ```bash
-git switch lab05/<student-id>
-git switch -c lab06/<student-id>
 cd training-project
 mkdir -p reports/lab06/screenshots
 test -f reports/lab06/REPORT.md || cp fixtures/lab06/REPORT.md reports/lab06/REPORT.md
@@ -692,6 +700,19 @@ The work is ready for demonstration only when all of the following success condi
 6. `learning-project prepare-report reports/lab06/REPORT.md` produces `reports/lab06/submission/REPORT.md` with the reached checkpoint images embedded.
 
 A failed check is a stopping condition, not permission to delete or overwrite recorded evidence. Preserve the failing message and follow the stopping path named in the owning student step.
+
+### GitHub branch check before submission
+
+Before submitting in Teams, push the verified commit on your personal branch to your fork. Replace `STUDENT-ID` with your identifier. Run the commands in order. The first two must show your fork as `origin` for fetch and push and `lab06/STUDENT-ID` as the current branch.
+
+```text
+git remote -v
+git branch --show-current
+git push -u origin HEAD
+git ls-remote --exit-code origin refs/heads/lab06/STUDENT-ID
+```
+
+The last command must return the full final commit hash recorded by verification. If the branch is missing, a command fails, or the hashes differ, resolve the discrepancy before submitting. Do not force-push.
 
 ## Submission artifacts
 
