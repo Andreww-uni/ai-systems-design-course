@@ -1,6 +1,6 @@
 # Module 04: Embeddings and Vector Retrieval — Laboratory
 
-Last updated: 2026-11-30
+Last updated: 2026-12-04
 
 > **Status:** Ready for Students — English laboratory and Ukrainian translation approved by the instructor on 2026-10-13
 
@@ -605,6 +605,18 @@ Do not edit or amend committed evidence after final verification. Only `reports/
 ## Final verification
 
 The complete work is ready for demonstration only when the public tests and domain verification pass, the completed source report contains all six checkpoint links, the exact branch head passes final verification, and the three post-commit submission files exist without changing committed evidence.
+
+### GitHub branch check before submission
+
+After the push described above, check the branch in your fork before submitting in Teams. Replace `STUDENT-ID` with your identifier. Run the commands in order. The first two must show your fork as `origin` for fetch and push and `lab04/STUDENT-ID` as the current branch.
+
+```text
+git remote -v
+git branch --show-current
+git ls-remote --exit-code origin refs/heads/lab04/STUDENT-ID
+```
+
+The last command must return the full final commit hash recorded by verification. If the branch is missing, a command fails, or the hashes differ, resolve the discrepancy before submitting. Do not force-push.
 
 ## Submission artifacts
 

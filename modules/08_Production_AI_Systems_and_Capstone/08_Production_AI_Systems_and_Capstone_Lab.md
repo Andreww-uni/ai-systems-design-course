@@ -1,6 +1,6 @@
 # Module 08: AI Systems: Production Readiness and Operations — Laboratory
 
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 > **Status:** Ready for Students
 
@@ -156,6 +156,19 @@ A passing result checks the submitted file inventory and its binding to the curr
 ```text
 uv run --locked learning-project prepare-report reports/lab08/REPORT.md
 ```
+
+### GitHub branch check before submission
+
+Before submitting in Teams, push the verified commit on your personal branch to your fork. Replace `STUDENT-ID` with your identifier. Run the commands in order. The first two must show your fork as `origin` for fetch and push and `lab08/STUDENT-ID` as the current branch.
+
+```text
+git remote -v
+git branch --show-current
+git push -u origin HEAD
+git ls-remote --exit-code origin refs/heads/lab08/STUDENT-ID
+```
+
+The last command must return the full final commit hash recorded by verification. If the branch is missing, a command fails, or the hashes differ, resolve the discrepancy before submitting. Do not force-push.
 
 ## Submission artifacts
 

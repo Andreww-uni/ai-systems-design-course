@@ -1,6 +1,6 @@
 # Модуль 08: Системи ШІ: готовність до експлуатації та супровід — Лабораторна робота
 
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 > **Status:** Ready for Students
 
@@ -156,6 +156,19 @@ uv run --locked learning-project lab08 verify --report-dir reports/lab08 --final
 ```text
 uv run --locked learning-project prepare-report reports/lab08/REPORT.md
 ```
+
+### Перевірка гілки на GitHub перед поданням
+
+Перед поданням у Teams надішліть перевірений коміт особистої гілки до свого форка. Замініть `STUDENT-ID` своїм ідентифікатором. Виконайте команди по черзі. Перші дві мають показати ваш форк як `origin` для отримання й надсилання змін та поточну гілку `lab08/STUDENT-ID`.
+
+```text
+git remote -v
+git branch --show-current
+git push -u origin HEAD
+git ls-remote --exit-code origin refs/heads/lab08/STUDENT-ID
+```
+
+Хеш із останньої команди має збігатися з повним хешем остаточного коміту в результаті перевірки. Якщо гілку не знайдено, команда завершилася помилкою або хеш не збігається, не подавайте роботу, доки не усунете розбіжність. Не використовуйте примусове надсилання.
 
 ## Артефакти подання
 

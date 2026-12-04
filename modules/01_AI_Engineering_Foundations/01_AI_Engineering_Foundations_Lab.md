@@ -1,6 +1,6 @@
 # Module 01: AI Engineering Foundations — Laboratory
 
-Last updated: 2026-11-30
+Last updated: 2026-12-04
 
 > **Status:** Ready for Students — revised opening structure approved by the instructor on 2026-09-22
 
@@ -569,6 +569,19 @@ The self-study sequence is ready for the scheduled demonstration only when all o
 - the external Markdown vault contains its neutral `README.md`, remains outside Git, and its current off-device protection or known limitation is stated in `REPORT.md`;
 - `sources/module-01-ai-engineering-foundations.md` in that vault records the theory path and the complete clone commit, while the vault contains no structured concept, graph-index, or vector-index output;
 - the committed and submitted evidence contains no credentials, tokens, authentication secrets, or unrelated private content.
+
+### GitHub branch check before submission
+
+After the push described above, check the branch in your fork before submitting in Teams. Replace `STUDENT-ID` with your identifier. Run the commands in order. The first two must show your fork as `origin` for fetch and push and `lab01/STUDENT-ID` as the current branch.
+
+```text
+git remote -v
+git branch --show-current
+git rev-parse HEAD
+git ls-remote --exit-code origin refs/heads/lab01/STUDENT-ID
+```
+
+The last command must return the same hash as local `HEAD`. If the branch is missing, a command fails, or the hashes differ, resolve the discrepancy before submitting. Do not force-push.
 
 ## Submission artifacts
 

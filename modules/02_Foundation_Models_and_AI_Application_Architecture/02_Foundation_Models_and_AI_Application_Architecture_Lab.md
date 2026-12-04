@@ -1,6 +1,6 @@
 # Module 02: Foundation Models and AI Application Architecture — Laboratory
 
-Last updated: 2026-11-30
+Last updated: 2026-12-04
 
 > **Status:** Ready for Students — revised opening structure approved by the instructor on 2026-09-22
 
@@ -518,6 +518,19 @@ The self-study sequence is ready for the scheduled demonstration only when all o
 - the ignored local `reports/lab02/submission/REPORT.md` contains the same report with all six images embedded and is absent from Git;
 - committed paths are under `training-project/reports/` and `training-project/student/` only;
 - the submitted evidence contains no credentials, tokens, payment-card data, or complete vault content.
+
+### GitHub branch check before submission
+
+After the push described above, check the branch in your fork before submitting in Teams. Replace `STUDENT-ID` with your identifier. Run the commands in order. The first two must show your fork as `origin` for fetch and push and `lab02/STUDENT-ID` as the current branch.
+
+```text
+git remote -v
+git branch --show-current
+git rev-parse HEAD
+git ls-remote --exit-code origin refs/heads/lab02/STUDENT-ID
+```
+
+The last command must return the same hash as local `HEAD`. In this lab the branch tip is the packaging commit, while the report identifies the earlier verified evidence commit. If the branch is missing, a command fails, or the hashes differ, resolve the discrepancy before submitting. Do not force-push.
 
 ## Submission artifacts
 

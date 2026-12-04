@@ -1,6 +1,6 @@
 # Module 05: **RAG** and Context Engineering — Laboratory
 
-Last updated: 2026-12-02
+Last updated: 2026-12-04
 
 > **Status:** Ready for Students — English laboratory and Ukrainian translation approved by the instructor on 2026-10-27
 
@@ -779,6 +779,19 @@ The work is ready for demonstration only when all of the following success condi
 6. `learning-project prepare-report reports/lab05/REPORT.md` produces `reports/lab05/submission/REPORT.md` with six embedded images.
 
 A failed check is a stopping condition, not permission to delete or overwrite recorded evidence. Preserve the failing message and follow the stopping path named in the owning student step.
+
+### GitHub branch check before submission
+
+Before submitting in Teams, push the verified commit on your personal branch to your fork. Replace `STUDENT-ID` with your identifier. Run the commands in order. The first two must show your fork as `origin` for fetch and push and `lab05/STUDENT-ID` as the current branch.
+
+```text
+git remote -v
+git branch --show-current
+git push -u origin HEAD
+git ls-remote --exit-code origin refs/heads/lab05/STUDENT-ID
+```
+
+The last command must return the full final commit hash recorded by verification. If the branch is missing, a command fails, or the hashes differ, resolve the discrepancy before submitting. Do not force-push.
 
 ## Submission artifacts
 
