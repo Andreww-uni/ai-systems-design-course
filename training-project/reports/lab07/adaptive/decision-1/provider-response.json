@@ -1,0 +1,5 @@
+{
+  "stdout": "{\"conversation_id\":\"102b06d9-d8a9-450d-9884-564b5b7b2acc\",\"status\":\"ERROR\",\"response\":\"{\\\"operation\\\": \\\"model-backed prerequisite-explanation operation\\\", \\\"arguments\\\": {}}\\n\",\"error\":\"API error (attempt 1): UNAVAILABLE (code 503): No capacity available for model gemini-4-hydrogen-low on the server\",\"duration_seconds\":62.4807708,\"num_turns\":1,\"usage\":{\"input_tokens\":11227,\"output_tokens\":341,\"thinking_tokens\":324,\"cache_read_tokens\":0,\"total_tokens\":11568},\"finished_reason\":\"error\"}\n",
+  "stderr": "",
+  "returncode": 0
+}

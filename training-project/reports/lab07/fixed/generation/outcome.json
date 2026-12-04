@@ -1,0 +1,17 @@
+{
+  "outcome_type": "generated prerequisite explanation",
+  "claims": [
+    {
+      "text": "In this teaching route, understanding embedding-based retrieval requires understanding a query embedding.",
+      "fragment_ids": [
+        "AP-1"
+      ]
+    },
+    {
+      "text": "A query embedding represents the question as a vector so it can be compared with stored vectors representing retrieval units, which explains how the question can be matched to candidate retrieval units.",
+      "fragment_ids": [
+        "AP-2"
+      ]
+    }
+  ]
+}

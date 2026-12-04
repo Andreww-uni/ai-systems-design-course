@@ -1,0 +1,8 @@
+{
+  "requested_model": "diagnostic-injected",
+  "failure": null,
+  "provider_process_seconds": 0.00045540000428445637,
+  "evidence_kind": "injected runner; not live attestation",
+  "timing_boundary": "One transport invocation through completion only.",
+  "consumption": "Full provider envelope preserved; missing usage is unknown, not zero."
+}

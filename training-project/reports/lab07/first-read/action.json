@@ -1,0 +1,7 @@
+{
+  "operation": "retrieval operation",
+  "arguments": {
+    "text query": "why a query embedding is needed for embedding-based retrieval",
+    "collection": "S-AGENT/v1"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "requested_model": "gemini-4-hydrogen-low",
+  "failure": "No unique JSON object in provider response.",
+  "provider_process_seconds": 68.93755790000432,
+  "evidence_kind": "live provider invocation",
+  "timing_boundary": "One transport invocation through completion only.",
+  "consumption": "Full provider envelope preserved; missing usage is unknown, not zero."
+}

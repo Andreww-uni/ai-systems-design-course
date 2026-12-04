@@ -1,0 +1,14 @@
+{
+  "status": "execution failure",
+  "failure": "No unique JSON object in provider response.",
+  "requested_model": "gemini-4-hydrogen-low",
+  "new_provider_invocations": 1,
+  "additional_decisions": 1,
+  "maximum_additional_decisions": 3,
+  "semantic_judgment": "not performed",
+  "task_accomplishment": "not judged",
+  "evidence_kind": "live continuation from retained first-action capture",
+  "continuation_seconds": 68.95551119997981,
+  "timing_boundary": "Continuation after capture validation; excludes predecessor execution and human evaluation.",
+  "consumption": "Raw envelopes retained; unavailable usage is unknown, not zero."
+}
