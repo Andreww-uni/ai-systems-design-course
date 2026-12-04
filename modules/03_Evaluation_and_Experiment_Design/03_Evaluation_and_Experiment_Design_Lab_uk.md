@@ -76,16 +76,26 @@ Last updated: 2026-12-04
 
 ## Початковий стан
 
-Створіть гілку від завершеної гілки лабораторної роботи 02:
+### Особиста гілка
+
+Почніть із завершеної гілки `lab02/STUDENT-ID`. Замініть `STUDENT-ID` своїм ідентифікатором. Створюйте гілку лише за чистого робочого дерева. Якщо `lab03/STUDENT-ID` уже існує, не створюйте її повторно: перейдіть на неї командою `git switch lab03/STUDENT-ID` і перевірте її назву.
+
+```text
+git switch lab02/STUDENT-ID
+git switch -c lab03/STUDENT-ID
+git branch --show-current
+```
+
+Команди виконують по черзі. Якщо команда завершується помилкою, зупиніться. Продовжуйте лише якщо `git branch --show-current` показує `lab03/STUDENT-ID`.
+
+Після перевірки гілки перейдіть до каталогу проєкту й задайте шлях до сховища:
 
 ```powershell
-git switch lab02/<student-id>
-git switch -c lab03/<student-id>
 cd .\training-project
 $vault = "C:\absolute\path\to\ai-systems-learning-vault"
 ```
 
-У Linux і macOS використовуйте ті самі команди Git, `cd training-project` і `vault="/absolute/path/to/ai-systems-learning-vault"`.
+У Linux і macOS використовуйте `cd training-project` і `vault="/absolute/path/to/ai-systems-learning-vault"`.
 
 Студент записує дані лише в `training-project/reports/` і `training-project/student/`. Курс надає та контролює `cases/lab03/`, `instructions/lab03/`, `schemas/`, `platform/` і `tests/public/`.
 

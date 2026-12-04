@@ -59,22 +59,25 @@ The teaching example applies the general control approach to explaining why a **
 
 The student runs the actual route and separately acts as **human evaluator**. The application owns source access, admission, permission checks, invocation, observation delivery and stopping limits. The **canonical knowledge collection** remains unchanged. Workspace report/runtime outputs are not accepted knowledge. The experiment does not implement a **multi-agent system** or another retrieval algorithm.
 
-All commands below run from the synchronized `training-project` directory. Replace `<student-id>` with the personal branch identifier; create that branch with the commands below before initialization. Do not begin model execution before the source report exists.
+Run the subsequent laboratory commands from the synchronized `training-project` directory. Do not begin model execution before the source report exists.
+
+### Personal branch
+
+Start from the completed `lab06/STUDENT-ID` branch. Replace `STUDENT-ID` with your identifier. Create the branch only from a clean working tree. If `lab07/STUDENT-ID` already exists, do not recreate it: run `git switch lab07/STUDENT-ID` and check its name.
+
+```text
+git switch lab06/STUDENT-ID
+git switch -c lab07/STUDENT-ID
+git branch --show-current
+```
+
+Run the commands one at a time. Stop if a command fails. Continue only if `git branch --show-current` shows `lab07/STUDENT-ID`.
 
 ## Steps
 
 ### Preparation — initialize the report
 
 The student follows [Laboratory standing rules](../../LABORATORY_STANDING_RULES.md), creates the personal branch `lab07/<student-id>` from the completed Laboratory 06 branch, and works from `training-project`. Before the first model call, the student initializes the source report and screenshot directory from the course-owned `fixtures/lab07/REPORT.md`:
-
-In these commands, replace `STUDENT-ID` with your identifier. If `lab07/STUDENT-ID` already exists, switch to it instead of creating it again.
-
-```text
-git switch lab06/STUDENT-ID
-git switch -c lab07/STUDENT-ID
-```
-
-Continue only after successfully switching to `lab07/STUDENT-ID`. Then initialize the report:
 
 ```text
 uv run learning-project lab07 init-report --report-dir reports/lab07

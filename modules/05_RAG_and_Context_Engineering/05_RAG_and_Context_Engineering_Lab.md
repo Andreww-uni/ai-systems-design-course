@@ -70,19 +70,29 @@ The course supplies:
 - **shared experiment protocol** `SEP-05-1`, three development **evaluation cases**, two **configuration roles**, the two-check **rubric**, and five **acceptance conditions**;
 - project commands, deterministic verifiers, and the Laboratory 05 report fixture.
 
-Create the personal Laboratory 05 branch from the completed Laboratory 04 branch. Initialize the source report and screenshot directory before running any Laboratory 05 operation.
+Initialize the source report and screenshot directory before running any Laboratory 05 operation.
+
+### Personal branch
+
+Start from the completed `lab04/STUDENT-ID` branch. Replace `STUDENT-ID` with your identifier. Create the branch only from a clean working tree. If `lab05/STUDENT-ID` already exists, do not recreate it: run `git switch lab05/STUDENT-ID` and check its name.
+
+```text
+git switch lab04/STUDENT-ID
+git switch -c lab05/STUDENT-ID
+git branch --show-current
+```
+
+Run the commands one at a time. Stop if a command fails. Continue only if `git branch --show-current` shows `lab05/STUDENT-ID`.
 
 ## Steps
 
-### Student Step 1 — Create the branch and initialize the report route
+### Student Step 1 — Initialize the report
 
 Start from the repository root.
 
 Windows PowerShell:
 
 ```powershell
-git switch lab04/<student-id>
-git switch -c lab05/<student-id>
 cd .\training-project
 New-Item -ItemType Directory -Force reports/lab05/screenshots | Out-Null
 if (-not (Test-Path reports/lab05/REPORT.md)) { Copy-Item fixtures/lab05/REPORT.md reports/lab05/REPORT.md }
@@ -91,8 +101,6 @@ if (-not (Test-Path reports/lab05/REPORT.md)) { Copy-Item fixtures/lab05/REPORT.
 Linux and macOS:
 
 ```bash
-git switch lab04/<student-id>
-git switch -c lab05/<student-id>
 cd training-project
 mkdir -p reports/lab05/screenshots
 test -f reports/lab05/REPORT.md || cp fixtures/lab05/REPORT.md reports/lab05/REPORT.md

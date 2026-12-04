@@ -71,18 +71,28 @@ Last updated: 2026-12-04
 - фікстури підготовки свідчень, випадки для оцінювання, еталони лише для оцінювача, один **бюджет контексту** на 250 символів, одну конфігурацію генератора, перевірки рубрики оцінювання та заздалегідь оголошені **умови прийняття**;
 - фікстуру звіту лабораторної роботи 06 `fixtures/lab06/REPORT.md`.
 
-Створити особисту гілку лабораторної роботи 06 від завершеної гілки лабораторної роботи 05. Ініціалізувати звіт-джерело та каталог знімків екрана до виконання будь-якої операції лабораторної роботи 06. Надані ранжування та зафіксовані пропозиції видобування є навчальними входами, а не новими вимірюваннями інформаційного пошуку чи рішеннями про прийняття.
+Ініціалізувати звіт-джерело та каталог знімків екрана до виконання будь-якої операції лабораторної роботи 06. Надані ранжування та зафіксовані пропозиції видобування є навчальними входами, а не новими вимірюваннями інформаційного пошуку чи рішеннями про прийняття.
+
+### Особиста гілка
+
+Почніть із завершеної гілки `lab05/STUDENT-ID`. Замініть `STUDENT-ID` своїм ідентифікатором. Створюйте гілку лише за чистого робочого дерева. Якщо `lab06/STUDENT-ID` уже існує, не створюйте її повторно: перейдіть на неї командою `git switch lab06/STUDENT-ID` і перевірте її назву.
+
+```text
+git switch lab05/STUDENT-ID
+git switch -c lab06/STUDENT-ID
+git branch --show-current
+```
+
+Команди виконують по черзі. Якщо команда завершується помилкою, зупиніться. Продовжуйте лише якщо `git branch --show-current` показує `lab06/STUDENT-ID`.
 
 ## Кроки
 
-### Крок студента 1 — Створити гілку та ініціалізувати маршрут звіту
+### Крок студента 1 — Ініціалізувати звіт
 Почати з кореня репозиторію:
 
 Windows PowerShell:
 
 ```powershell
-git switch lab05/<student-id>
-git switch -c lab06/<student-id>
 cd .\training-project
 New-Item -ItemType Directory -Force reports/lab06/screenshots | Out-Null
 if (-not (Test-Path reports/lab06/REPORT.md)) { Copy-Item fixtures/lab06/REPORT.md reports/lab06/REPORT.md }
@@ -91,8 +101,6 @@ if (-not (Test-Path reports/lab06/REPORT.md)) { Copy-Item fixtures/lab06/REPORT.
 Linux and macOS:
 
 ```bash
-git switch lab05/<student-id>
-git switch -c lab06/<student-id>
 cd training-project
 mkdir -p reports/lab06/screenshots
 test -f reports/lab06/REPORT.md || cp fixtures/lab06/REPORT.md reports/lab06/REPORT.md

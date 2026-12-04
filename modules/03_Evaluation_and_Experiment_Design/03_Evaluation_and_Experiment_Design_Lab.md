@@ -76,16 +76,26 @@ Keep provider credentials outside commands, files, screenshots, commits, and sub
 
 ## Starting state
 
-Create the branch from the completed Laboratory 02 branch:
+### Personal branch
+
+Start from the completed `lab02/STUDENT-ID` branch. Replace `STUDENT-ID` with your identifier. Create the branch only from a clean working tree. If `lab03/STUDENT-ID` already exists, do not recreate it: run `git switch lab03/STUDENT-ID` and check its name.
+
+```text
+git switch lab02/STUDENT-ID
+git switch -c lab03/STUDENT-ID
+git branch --show-current
+```
+
+Run the commands one at a time. Stop if a command fails. Continue only if `git branch --show-current` shows `lab03/STUDENT-ID`.
+
+After checking the branch, enter the project directory and set the vault path:
 
 ```powershell
-git switch lab02/<student-id>
-git switch -c lab03/<student-id>
 cd .\training-project
 $vault = "C:\absolute\path\to\ai-systems-learning-vault"
 ```
 
-Linux and macOS use the same Git commands, `cd training-project`, and `vault="/absolute/path/to/ai-systems-learning-vault"`.
+Linux and macOS use `cd training-project` and `vault="/absolute/path/to/ai-systems-learning-vault"`.
 
 The student writes only under `training-project/reports/` and `training-project/student/`. The course provides and controls `cases/lab03/`, `instructions/lab03/`, `schemas/`, `platform/`, and `tests/public/`.
 

@@ -82,13 +82,25 @@ The student performs:
 - verification of every explicit numerator and denominator;
 - the bounded configuration decision.
 
-Create the Laboratory 04 branch from the completed Laboratory 03 branch, then initialize the source report and screenshot directory before running any Laboratory 04 operation.
+### Personal branch
+
+Start from the completed `lab03/STUDENT-ID` branch. Replace `STUDENT-ID` with your identifier. Create the branch only from a clean working tree. If `lab04/STUDENT-ID` already exists, do not recreate it: run `git switch lab04/STUDENT-ID` and check its name.
+
+```text
+git switch lab03/STUDENT-ID
+git switch -c lab04/STUDENT-ID
+git branch --show-current
+```
+
+Run the commands one at a time. Stop if a command fails. Continue only if `git branch --show-current` shows `lab04/STUDENT-ID`.
+
+### Report initialization
+
+After checking the branch, initialize the report and screenshot directory before running any Laboratory 04 operation.
 
 Windows PowerShell:
 
 ```powershell
-git switch lab03/<student-id>
-git switch -c lab04/<student-id>
 cd .\training-project
 New-Item -ItemType Directory -Force .\reports\lab04\screenshots | Out-Null
 if (-not (Test-Path .\reports\lab04\REPORT.md)) {
@@ -99,8 +111,6 @@ if (-not (Test-Path .\reports\lab04\REPORT.md)) {
 Linux and macOS:
 
 ```bash
-git switch lab03/<student-id>
-git switch -c lab04/<student-id>
 cd training-project
 mkdir -p reports/lab04/screenshots
 test -f reports/lab04/REPORT.md || cp fixtures/lab04/REPORT.md reports/lab04/REPORT.md

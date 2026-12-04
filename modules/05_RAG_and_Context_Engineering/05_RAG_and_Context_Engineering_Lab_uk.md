@@ -70,19 +70,29 @@ Last updated: 2026-12-04
 - **спільний протокол експерименту** (**Shared experiment protocol**) `SEP-05-1`, три **випадки для оцінювання** розроблення, дві конфігураційні ролі, рубрику з двома перевірками та п'ять **умов прийняття**;
 - команди проєкту, детерміновані верифікатори та фікстуру звіту лабораторної роботи 05.
 
-Створіть особисту гілку лабораторної роботи 05 від завершеної гілки лабораторної роботи 04. Ініціалізуйте вихідний звіт і каталог знімків екрана до виконання будь-якої операції лабораторної роботи 05.
+Ініціалізуйте вихідний звіт і каталог знімків екрана до виконання будь-якої операції лабораторної роботи 05.
+
+### Особиста гілка
+
+Почніть із завершеної гілки `lab04/STUDENT-ID`. Замініть `STUDENT-ID` своїм ідентифікатором. Створюйте гілку лише за чистого робочого дерева. Якщо `lab05/STUDENT-ID` уже існує, не створюйте її повторно: перейдіть на неї командою `git switch lab05/STUDENT-ID` і перевірте її назву.
+
+```text
+git switch lab04/STUDENT-ID
+git switch -c lab05/STUDENT-ID
+git branch --show-current
+```
+
+Команди виконують по черзі. Якщо команда завершується помилкою, зупиніться. Продовжуйте лише якщо `git branch --show-current` показує `lab05/STUDENT-ID`.
 
 ## Кроки
 
-### Крок студента 1 — Створити гілку та ініціалізувати шлях звіту
+### Крок студента 1 — Ініціалізувати звіт
 
 Виконуйте команди з кореня репозиторію.
 
 Windows PowerShell:
 
 ```powershell
-git switch lab04/<student-id>
-git switch -c lab05/<student-id>
 cd .\training-project
 New-Item -ItemType Directory -Force reports/lab05/screenshots | Out-Null
 if (-not (Test-Path reports/lab05/REPORT.md)) { Copy-Item fixtures/lab05/REPORT.md reports/lab05/REPORT.md }
@@ -91,8 +101,6 @@ if (-not (Test-Path reports/lab05/REPORT.md)) { Copy-Item fixtures/lab05/REPORT.
 Linux і macOS:
 
 ```bash
-git switch lab04/<student-id>
-git switch -c lab05/<student-id>
 cd training-project
 mkdir -p reports/lab05/screenshots
 test -f reports/lab05/REPORT.md || cp fixtures/lab05/REPORT.md reports/lab05/REPORT.md

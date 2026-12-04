@@ -82,13 +82,25 @@ Last updated: 2026-12-04
 - перевірку кожного явного чисельника та знаменника;
 - обмежене рішення щодо конфігурації.
 
-Створіть гілку лабораторної роботи 04 від завершеної гілки лабораторної роботи 03, а потім ініціалізуйте вихідний звіт і каталог знімків екрана до виконання будь-якої операції лабораторної роботи 04.
+### Особиста гілка
+
+Почніть із завершеної гілки `lab03/STUDENT-ID`. Замініть `STUDENT-ID` своїм ідентифікатором. Створюйте гілку лише за чистого робочого дерева. Якщо `lab04/STUDENT-ID` уже існує, не створюйте її повторно: перейдіть на неї командою `git switch lab04/STUDENT-ID` і перевірте її назву.
+
+```text
+git switch lab03/STUDENT-ID
+git switch -c lab04/STUDENT-ID
+git branch --show-current
+```
+
+Команди виконують по черзі. Якщо команда завершується помилкою, зупиніться. Продовжуйте лише якщо `git branch --show-current` показує `lab04/STUDENT-ID`.
+
+### Ініціалізація звіту
+
+Після перевірки гілки ініціалізуйте звіт і каталог знімків екрана до виконання будь-якої операції лабораторної роботи 04.
 
 Windows PowerShell:
 
 ```powershell
-git switch lab03/<student-id>
-git switch -c lab04/<student-id>
 cd .\training-project
 New-Item -ItemType Directory -Force .\reports\lab04\screenshots | Out-Null
 if (-not (Test-Path .\reports\lab04\REPORT.md)) {
@@ -99,8 +111,6 @@ if (-not (Test-Path .\reports\lab04\REPORT.md)) {
 Linux і macOS:
 
 ```bash
-git switch lab03/<student-id>
-git switch -c lab04/<student-id>
 cd training-project
 mkdir -p reports/lab04/screenshots
 test -f reports/lab04/REPORT.md || cp fixtures/lab04/REPORT.md reports/lab04/REPORT.md

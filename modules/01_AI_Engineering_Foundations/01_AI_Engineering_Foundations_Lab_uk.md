@@ -195,8 +195,6 @@ git remote -v
 ```powershell
 git remote add upstream https://github.com/sobol-mo/ai-systems-design-course.git
 git remote -v
-git switch -c lab01/<student-id>
-git branch --show-current
 ```
 
 Якщо `upstream` уже існує, перевірити його замість повторного додавання. Використати короткий інституційний ідентифікатор, який не розкриває зайвих персональних даних.
@@ -211,6 +209,18 @@ upstream  https://github.com/sobol-mo/ai-systems-design-course.git (push)
 ```
 
 `origin` — це особистий репозиторій студента на GitHub. Файли, що належать студентові, фіксуються комітом на особистій гілці й надсилаються лише до `origin`. `upstream` — це опублікований курс викладача. Теки, що належать `upstream`, оновлюються отриманням із `upstream`, а не редагуванням і не надсиланням змін до них.
+
+### Особиста гілка
+
+Початкова гілка — `main` у щойно клонованому форку. Замініть `STUDENT-ID` своїм ідентифікатором. Створюйте гілку лише за чистого робочого дерева. Якщо `lab01/STUDENT-ID` уже існує, не створюйте її повторно: перейдіть на неї командою `git switch lab01/STUDENT-ID` і перевірте її назву.
+
+```text
+git switch main
+git switch -c lab01/STUDENT-ID
+git branch --show-current
+```
+
+Команди виконують по черзі. Якщо команда завершується помилкою, зупиніться. Продовжуйте лише якщо `git branch --show-current` показує `lab01/STUDENT-ID`.
 
 Підтвердити, що клон містить `modules\01_AI_Engineering_Foundations\` і `training-project\fixtures\windows\lab01-workstation-windows11.dsc.yaml`. Пізніші кроки використовують ці шляхи. Їх не постачають як окремі вкладення.
 

@@ -195,8 +195,6 @@ Add the instructor repository as `upstream` so later course publications can be 
 ```powershell
 git remote add upstream https://github.com/sobol-mo/ai-systems-design-course.git
 git remote -v
-git switch -c lab01/<student-id>
-git branch --show-current
 ```
 
 If `upstream` already exists, verify it instead of adding it again. Use a short institutional identifier that does not expose unnecessary personal data.
@@ -211,6 +209,18 @@ upstream  https://github.com/sobol-mo/ai-systems-design-course.git (push)
 ```
 
 `origin` is the student's personal GitHub repository. Student-owned files are committed on the personal branch and pushed only to `origin`. `upstream` is the instructor's published course. Upstream-owned folders are updated by fetching from `upstream`, not by editing them and not by pushing to them.
+
+### Personal branch
+
+Start from `main` in the newly cloned fork. Replace `STUDENT-ID` with your identifier. Create the branch only from a clean working tree. If `lab01/STUDENT-ID` already exists, do not recreate it: run `git switch lab01/STUDENT-ID` and check its name.
+
+```text
+git switch main
+git switch -c lab01/STUDENT-ID
+git branch --show-current
+```
+
+Run the commands one at a time. Stop if a command fails. Continue only if `git branch --show-current` shows `lab01/STUDENT-ID`.
 
 Confirm that the clone contains `modules\01_AI_Engineering_Foundations\` and `training-project\fixtures\windows\lab01-workstation-windows11.dsc.yaml`. Later steps use those paths. They are not supplied as separate attachments.
 

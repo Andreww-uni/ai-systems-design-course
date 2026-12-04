@@ -36,7 +36,23 @@ Last updated: 2026-12-04
 
 Використати синхронізований каталог `training-project` і незмінений навчальний ресурс `cases/lab07/accessible-passages.json`. Використовувати нові каталоги для результатів. Команди не використовують повторно й не перезаписують спробу лабораторної роботи 07.
 
-Ознайомитися з [постійними правилами лабораторних робіт](../../LABORATORY_STANDING_RULES.md). Працювати в особистій гілці `lab08/<student-id>` у власному форку. З каталогу `training-project` створити `reports/lab08/REPORT.md` на основі `fixtures/lab08/REPORT.md` та каталог `reports/lab08/screenshots`:
+### Особиста гілка
+
+Початкова гілка — `main`, синхронізована з репозиторієм курсу. Для цієї роботи потрібні матеріали курсу, а не результати особистої гілки ЛР07. Замініть `STUDENT-ID` своїм ідентифікатором. Створюйте гілку лише за чистого робочого дерева. Якщо `lab08/STUDENT-ID` уже існує, не створюйте її повторно: перейдіть на неї командою `git switch lab08/STUDENT-ID` і перевірте її назву.
+
+```text
+git switch main
+git fetch upstream
+git merge --ff-only upstream/main
+git switch -c lab08/STUDENT-ID
+git branch --show-current
+```
+
+Команди виконують по черзі. Якщо команда завершується помилкою, зупиніться. Продовжуйте лише якщо `git branch --show-current` показує `lab08/STUDENT-ID`.
+
+### Ініціалізація звіту
+
+Ознайомитися з [постійними правилами лабораторних робіт](../../LABORATORY_STANDING_RULES.md). З каталогу `training-project` створити `reports/lab08/REPORT.md` на основі `fixtures/lab08/REPORT.md` та каталог `reports/lab08/screenshots`:
 
 ```text
 uv run --locked learning-project lab08 init-report --report-dir reports/lab08

@@ -36,7 +36,23 @@ A Ukrainian report records the actual attempt, separate human judgments and exec
 
 Use the synchronized `training-project` directory and the unchanged teaching resource `cases/lab07/accessible-passages.json`. Use unused output directories. The commands below do not reuse or overwrite the Laboratory 07 attempt.
 
-Read the [Laboratory standing rules](../../LABORATORY_STANDING_RULES.md). Work on your personal branch `lab08/<student-id>` in your fork. From `training-project`, initialize `reports/lab08/REPORT.md` from `fixtures/lab08/REPORT.md` and create `reports/lab08/screenshots`:
+### Personal branch
+
+Start from `main`, synchronized with the course repository.This lab uses the course materials, not the results from your Laboratory 07 branch. Replace `STUDENT-ID` with your identifier. Create the branch only from a clean working tree. If `lab08/STUDENT-ID` already exists, do not recreate it: run `git switch lab08/STUDENT-ID` and check its name.
+
+```text
+git switch main
+git fetch upstream
+git merge --ff-only upstream/main
+git switch -c lab08/STUDENT-ID
+git branch --show-current
+```
+
+Run the commands one at a time. Stop if a command fails. Continue only if `git branch --show-current` shows `lab08/STUDENT-ID`.
+
+### Report initialization
+
+Read the [Laboratory standing rules](../../LABORATORY_STANDING_RULES.md). From `training-project`, initialize `reports/lab08/REPORT.md` from `fixtures/lab08/REPORT.md` and create `reports/lab08/screenshots`:
 
 ```text
 uv run --locked learning-project lab08 init-report --report-dir reports/lab08

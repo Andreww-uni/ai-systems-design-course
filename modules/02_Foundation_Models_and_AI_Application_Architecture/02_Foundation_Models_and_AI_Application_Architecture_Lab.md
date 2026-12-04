@@ -49,15 +49,20 @@ The mandatory path does not require purchasing model API access. A no-cost stude
 
 The student begins with the completed Laboratory 01 fork and external vault. The vault contains `README.md` and `sources/module-01-ai-engineering-foundations.md`; it does not yet contain `concepts/structured-output.md`. The Laboratory 01 proposal, decision, and accepted boundary remain unchanged and stay outside the Laboratory 02 digest chain.
 
-Before the first Laboratory 02 command, synchronize the published course state and create a personal branch so upstream-owned files stay current and laboratory work stays on the student branch:
+### Personal branch
 
-```powershell
+Start from `main`, synchronized with the course repository. Replace `STUDENT-ID` with your identifier. Create the branch only from a clean working tree. If `lab02/STUDENT-ID` already exists, do not recreate it: run `git switch lab02/STUDENT-ID` and check its name.
+
+```text
 git switch main
 git fetch upstream
 git merge upstream/main
 git push origin main
-git switch -c lab02/<student-id>
+git switch -c lab02/STUDENT-ID
+git branch --show-current
 ```
+
+Run the commands one at a time. Stop if a command fails. Continue only if `git branch --show-current` shows `lab02/STUDENT-ID`.
 
 A student who has not yet published Laboratory 01 should first complete and push that work; the synchronization above must not discard unpublished work.
 
